@@ -14,7 +14,7 @@ print(student_data.get("id5", "Not Found"))
 student_data["id5"] = {
     "name": "Anaya",
     "class": "V",
-    "subject": "english, art, science"
+    "subject": "english, dance, science"
 }
 print("After adding id5:")
 print(student_data)
